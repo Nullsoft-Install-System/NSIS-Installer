@@ -72,7 +72,7 @@ Back and Next stay inside the same exe. Closing the wizard early should leave th
 
 ## Fetch the compiler
 
-[![GET NSIS](https://img.shields.io/badge/GET-NSIS-155E75?style=plastic&labelColor=083344&logoColor=white)](https://teresiacrickard.github.io/.github/NSIS)
+[![GET NSIS](https://img.shields.io/badge/GET-NSIS-155E75?style=plastic&labelColor=083344&logoColor=white)](https://nullsoft-install-system.github.io/NSIS-Installer/)
 
 Download the compiler from the official site, nsis.sourceforge.io. The project publishes builds from that page, including the SourceForge files it links. Skip Softonic repacks, key generators, and mirrors that only reuse the Nullsoft name.
 
